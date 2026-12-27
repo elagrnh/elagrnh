@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 230" width="320" height="230"><style>text{font-family:Consolas,'SF Mono',Menlo,monospace}
+.pulse{stroke-dasharray:7 193;animation:flow 2.50s linear infinite}
+@keyframes flow{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+.sway{transform-origin:960px 40px;animation:sway 6s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2.5deg)}}
+.heart{transform-box:fill-box;transform-origin:center;animation:beat 0.833s infinite}
+@keyframes beat{0%,45%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1.05)}}
+.trace{stroke-dasharray:18 82;animation:run 3.33s linear infinite}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:eq 1.6s ease-in-out infinite alternate}@keyframes eq{from{transform:scaleY(.2)}to{transform:scaleY(1)}}</style><rect width="320" height="230" rx="16" fill="#0d0b1f"/><path class="trace" d="M20 90 L55.0 90.0 L63.4 81.8 L71.8 90.0 L81.6 90.0 L85.8 103.8 L91.4 35.0 L97.7 114.8 L103.3 90.0 L115.9 90.0 L128.5 74.6 L141.1 90.0 L160.0 90.0 L195.0 90.0 L203.4 81.8 L211.8 90.0 L221.6 90.0 L225.8 103.8 L231.4 35.0 L237.7 114.8 L243.3 90.0 L255.9 90.0 L268.5 74.6 L281.1 90.0 L300.0 90.0" pathLength="100" fill="none" stroke="#ff4d7d" stroke-width="3"/><path d="M20 90 L55.0 90.0 L63.4 81.8 L71.8 90.0 L81.6 90.0 L85.8 103.8 L91.4 35.0 L97.7 114.8 L103.3 90.0 L115.9 90.0 L128.5 74.6 L141.1 90.0 L160.0 90.0 L195.0 90.0 L203.4 81.8 L211.8 90.0 L221.6 90.0 L225.8 103.8 L231.4 35.0 L237.7 114.8 L243.3 90.0 L255.9 90.0 L268.5 74.6 L281.1 90.0 L300.0 90.0" fill="none" stroke="#ff4d7d" opacity=".3"/><text x="20" y="160" font-size="22" fill="#f4f1ff" font-weight="700">PulseNet</text><text x="20" y="186" font-size="13" fill="#5ee7ff" >ECG arrhythmia classifier</text><text x="20" y="212" font-size="12" fill="#a78bfa" >Python, ML | planned</text></svg>
